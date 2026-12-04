@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soft cream-rose gift box shadow -->
+    <path
+        android:fillColor="#338E3B56"
+        android:pathData="M30,45 L80,45 C81.5,45 82.5,46.2 82.5,47.5 L82.5,79 C82.5,81.5 80.5,83.5 78,83.5 L32,83.5 C29.5,83.5 27.5,81.5 27.5,79 L27.5,47.5 C27.5,46.2 28.5,45 30,45 Z" />
+    <!-- Gift box lower body (cream-blush) -->
+    <path
+        android:fillColor="#FFF8F5"
+        android:pathData="M29,46 L79,46 L79,77 C79,79.2 77.2,81 75,81 L33,81 C30.8,81 29,79.2 29,77 Z" />
+    <!-- Gift box lid (warm rose pink) -->
+    <path
+        android:fillColor="#E57396"
+        android:pathData="M26,38 L82,38 C83.1,38 84,38.9 84,40 L84,47 C84,48.1 83.1,49 82,49 L26,49 C24.9,49 24,48.1 24,47 L24,40 C24,38.9 24.9,38 26,38 Z" />
+    <!-- Vertical rose-gold ribbon on box -->
+    <path
+        android:fillColor="#D4A373"
+        android:pathData="M50,38 L58,38 L58,81 L50,81 Z" />
+    <!-- Ribbon bow left loop -->
+    <path
+        android:fillColor="#E0B184"
+        android:pathData="M54,38 C46,38 35,34 36,27 C37,22 45,25 52,35 Z" />
+    <!-- Ribbon bow right loop -->
+    <path
+        android:fillColor="#E0B184"
+        android:pathData="M54,38 C62,38 73,34 72,27 C71,22 63,25 56,35 Z" />
+    <!-- Ribbon bow center knot -->
+    <path
+        android:fillColor="#C6915E"
+        android:pathData="M54,32 C56.5,32 58.5,34 58.5,36.5 C58.5,39 56.5,41 54,41 C51.5,41 49.5,39 49.5,36.5 C49.5,34 51.5,32 54,32 Z" />
+    <!-- Subtle gold sparkle accents -->
+    <path
+        android:fillColor="#FFF4D6"
+        android:pathData="M27,26 L28.5,29.5 L32,31 L28.5,32.5 L27,36 L25.5,32.5 L22,31 L25.5,29.5 Z" />
+    <path
+        android:fillColor="#FFF4D6"
+        android:pathData="M81,24 L82,26.5 L84.5,27.5 L82,28.5 L81,31 L80,28.5 L77.5,27.5 L80,26.5 Z" />
+</vector>

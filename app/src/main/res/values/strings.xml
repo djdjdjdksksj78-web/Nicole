@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Nicole\'s Advent</string>
+    <string name="login_subtitle">A 28-Day Birthday &amp; Holiday Keepsake</string>
+    <string name="login_username_label">Username</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_remember_me">Remember me on this device</string>
+    <string name="login_button">Open Calendar</string>
+    <string name="login_error_invalid">Incorrect username or password. Please try again, baby.</string>
+    <string name="gift_intro_title">A Little Gift For You</string>
+    <string name="gift_intro_subtitle">28 days of letters, memories, and surprises\nDecember 5, 2026 – January 1, 2027</string>
+    <string name="gift_intro_button">Open Your Gift</string>
+    <string name="calendar_header_title">Nicole\'s Advent</string>
+    <string name="calendar_header_dates">Dec 5, 2026 – Jan 1, 2027</string>
+    <string name="settings_title">Settings &amp; Preferences</string>
+    <string name="close_door">Close</string>
+</resources>

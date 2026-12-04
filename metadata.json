@@ -1,0 +1,6 @@
+{
+  "name": "Nicole's Advent",
+  "description": "A personalized 28-day pink marble birthday and holiday Advent Calendar gift for Nicole (December 5, 2026 - January 1, 2027).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
